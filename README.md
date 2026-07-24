@@ -1,6 +1,6 @@
-# Asynchronous AI Contract Triage & Compliance Routing Pipeline ⚖️🤖
+# AI Contract Triage & Compliance Routing Pipeline ⚖️🤖
 
-A production grade, event-driven Legal Operations (LegalOps) architecture engineered entirely on iPadOS. This system automates the ingestion, structural text flattening, semantic analysis, and conditional routing of commercial agreements to eliminate manual compliance bottlenecks.
+A production grade, event driven Legal Operations (LegalOps) architecture engineered entirely on iPadOS. This system automates the ingestion, structural text flattening, semantic analysis, and conditional routing of commercial agreements to eliminate manual compliance bottlenecks.
 
 ---
 
